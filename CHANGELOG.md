@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.5](https://github.com/langchain-ai/langsmith-python/compare/v0.16.4...v0.16.5) (2026-12-01)
+
+
+### Features
+
+* **sdk:** generate organization data planes ([fd55954](https://github.com/langchain-ai/langsmith-python/commit/fd55954c37a460de2bd36a610d2afe88ceb986d0))
+
 ## [0.16.4](https://github.com/langchain-ai/langsmith-python/compare/v0.16.3...v0.16.4) (2026-12-01)
 
 
